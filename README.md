@@ -24,8 +24,7 @@ Entiendo que el código tiene un propósito de negocio, por lo que le doy mucha 
 Actualmente sigo afinando mi lógica algorítmica en Java, estructurando funciones complejas, y preparándome para dar el salto al desarrollo de APIs RESTful.
 
 ## 📫 Cómo contactarme
-*   **LinkedIn:** [Pega aquí tu URL de LinkedIn]
-*   **Email:** [Pega aquí tu correo profesional]
+*   **Email:** louis13ms@gmail.com
 *   **Portafolio:** [Pega aquí tu enlace de Vercel]
 
 ---
